@@ -1,3 +1,8 @@
+/*
+ * Video YouTube (Short): https://youtube.com/shorts/nkLXmrsWVXU
+ * Channel: Sagalana — https://www.youtube.com/@sagalana8347
+ */
+
 // JemuranOtomatis.ino — Jemuran masuk sendiri saat hujan (ESP32 + sensor hujan + servo)
 //
 // Cara kerja:
