@@ -1,5 +1,7 @@
 # Jemuran Otomatis — ESP32 + Sensor Hujan + Servo
 
+Video YouTube (Short): https://youtube.com/shorts/nkLXmrsWVXU
+
 Kamu jemur baju pagi-pagi, siang hujan turun, pulang-pulang bajumu basah lagi. Alat ini yang jaga: sensor hujan basah, ESP32 membaca, servo menarik jemuran masuk sendiri — dan HP kamu langsung dapat notifikasi Telegram — "Hujan! Jemuran sudah masuk."
 
 Kode dari YouTube Short **"Jemuran Otomatis"**.
